@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.swp
+*~
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environment
+# Recommend using a tool like pipenv or virtualenv and ignoring the created environment folder.
+# Common folder names:
+venv/
+env/
+myenv/
+.venv/
+
+# Django
+*.sqlite3  # Ignore local SQLite database file
+db.sqlite3 # Specific ignore for the common default db name
+/media/    # User-uploaded media files (can be large and are env-specific)
+/static/   # Collected static files (if generated locally and not pushed)
+.env       # Environment variable files for local settings
+
+# IDE-specific files
+.idea/     # PyCharm IDE files
+.vscode/   # VS Code settings and launch files (optional, can be useful to share some)
+
+# OS-specific files
+.DS_Store  # macOS files
+Thumbs.db  # Windows files
+
+# Dependency management lock files (optional, depends on your preference, generally recommended to include)
+# Pipfile.lock
+# poetry.lock

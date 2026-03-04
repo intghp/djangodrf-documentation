@@ -18,20 +18,20 @@ myenv/
 .venv/
 
 # Django
-*.sqlite3  # Ignore local SQLite database file
-db.sqlite3 # Specific ignore for the common default db name
-/media/    # User-uploaded media files (can be large and are env-specific)
-/static/   # Collected static files (if generated locally and not pushed)
-.env       # Environment variable files for local settings
+*.sqlite3
+db.sqlite3
+/media/
+/static/
+.env
 
 # IDE-specific files
-.idea/     # PyCharm IDE files
-.vscode/   # VS Code settings and launch files (optional, can be useful to share some)
+.idea/
+.vscode/
 
 # OS-specific files
-.DS_Store  # macOS files
-Thumbs.db  # Windows files
+.DS_Store
+Thumbs.db
 
 # Dependency management lock files (optional, depends on your preference, generally recommended to include)
-# Pipfile.lock
-# poetry.lock
+Pipfile.lock
+poetry.lock
